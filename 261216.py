@@ -47,4 +47,7 @@
 # print(f'7칸 출력\n{txt1:7s}{txt2:7s}?')
 r = 5
 pi = 3.14
-print('넓이는%d*%d*%.2f'%(r,r,pi))
+#print('넓이는%d*%d*%.2f=%.1f' %(r,r,pi,r*r*pi))
+# print('넓이는{0}*{0}*{1}={2}'.format(r,pi,r*r*pi))
+print('\n{0:d}*{0:d}*{2:f}={3}'.format(r,r,pi,r*r*pi))
+
