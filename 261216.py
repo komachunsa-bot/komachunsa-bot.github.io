@@ -45,9 +45,54 @@
 # txt2="World!"
 # print(f'기본 출력\n{txt1:s}{txt2:s}')
 # print(f'7칸 출력\n{txt1:7s}{txt2:7s}?')
-r = 5
-pi = 3.14
+# r = 5
+# pi = 3.14
 #print('넓이는%d*%d*%.2f=%.1f' %(r,r,pi,r*r*pi))
 # print('넓이는{0}*{0}*{1}={2}'.format(r,pi,r*r*pi))
-print('\n{0:d}*{0:d}*{2:f}={3}'.format(r,r,pi,r*r*pi))
+# print('\n{0}*{0}*{2}={3}'.format(r,r,pi,r*r*pi))
+# print(f'\n넓이는{r}*{r}*{pi}={r*r*pi}')
+# golden_ratio=1.61804
+# print(f'소수 첫째자리까지 출력:{golden_ratio:.1f}')
+# print(f'소수 둘째자리까지 출력:{golden_ratio:.2f}')
+# print(f'소수 셋째자리까지 출력:{golden_ratio:.3f}')
+# print(f'소수 넷째자리까지 출력:{golden_ratio:.4f}')
+
+
+# input1 = input('>>')
+
+# #print(':',input1)
+# print(input1, ' x2 = ', input1+input1)
+
+# num = int(input1)
+
+# print(num, ' x2 = ', num+num)
+
+# egg=input("계란은 몇개?")
+# print(egg, type(egg))
+
+# egg=int(egg)
+# print(egg, type(egg))
+# attack=input("공격력은?")
+# scale=input("배율은?")
+# print("데미지는 ", attack*scale)
+# attack=int(input("공격력은?"))
+# scale = float(input("배율은?"))
+# print("데미지는 ", attack*scale)
+# minute= input("분을 입력하세요:")
+# minute= int(minute)
+# second=60*minute
+# text=str(minute)+"분="+str(second)+"초"
+# print(text)
+
+# nickname=input("닉네임을 입력하세요")
+# print(f"환영합니다 {nickname}님!")
+
+# float=input("실수를 입력하세요")
+# print(f"56.789 {float}")
+
+first=input("첫번째 숫자를 입력하세요:")
+second=input("두번쨰 숫자를 입력하세요:")
+third=input("세번째 숫자를 입력하세요:")
+t(f"name(first)+name(second)+name(third)")
+
 
