@@ -87,12 +87,30 @@
 # nickname=input("닉네임을 입력하세요")
 # print(f"환영합니다 {nickname}님!")
 
-# float=input("실수를 입력하세요")
-# print(f"56.789 {float}")
+# float1=input("실수를 입력하세요")
+# float = 10 times
+# print(f"{float1}")
 
-first=input("첫번째 숫자를 입력하세요:")
-second=input("두번쨰 숫자를 입력하세요:")
-third=input("세번째 숫자를 입력하세요:")
-t(f"name(first)+name(second)+name(third)")
+first=int(input("첫번째 숫자를 입력하세요:"))
+second=int(input("두번쨰 숫자를 입력하세요:"))
+third=int(input("세번째 숫자를 입력하세요:"))
+print("총합", first + second+ third)
 
+
+
+# num =  input("실수를 입략하세요")
+# num = float (num)
+# result = num * 10
+# print(result)
+
+# r = float(input("반지름을 구하세요 : " ))
+# A = r * r * 3.14
+# B =  2 * r * 3.14
+# print("원을 넓이" , A)
+# print("원을 둘레길이" , B)
+
+# top = float(input("윗변을 입력하세요" ))
+# under = float(input("밑면을 입력하세요"))
+# fit = float(input("높이를 입력하세요"))
+# print((top+under)* fit / 2)
 
